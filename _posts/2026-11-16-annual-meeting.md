@@ -14,7 +14,7 @@ header:
 시간: 2026년 12월 11일(금)
 
 # 안내 포스터
-[확인하기/Check](/assets/annual-meeting/PAGK_2026_Annual_Meeting 1116.pdf){: .btn .btn--primary}
+[확인하기/Check](/assets/annual-meeting/PAGK_2026_Annual_Meeting_최종.pdf){: .btn .btn--primary}
 
 # 등록
 [등록하기](https://docs.google.com/forms/d/e/1FAIpQLScZMpuICLn7qy81FH8pIkPRapeKfeYWpuCFIfEBAwD5d854dQ/viewform){: .btn .btn--primary}
