@@ -4,8 +4,8 @@ date :  "2026-12-11"
 categories : ['photos']
 tags :  ["Annual Meeting", "Workshop"]
 header:
-  teaser: /assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpg
-  image: /assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpg
+  teaser: /assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpeg
+  image: /assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpeg
 ---
 
 
@@ -16,23 +16,23 @@ header:
 
 <!--[Google Photos](https://photos.app.goo.gl/HzsJoiFrZ12c5Kxe8){: .btn .btn--primary}-->
 
-![](/assets/posts/2026-annual_meeting_photos/워크샵_단체사진.jpg)
-![](/assets/posts/2026-annual_meeting_photos/한종성1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/김재현1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/장하영1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/본행사_단체사진.jpg)
-![](/assets/posts/2026-annual_meeting_photos/김재경1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/김소영1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/이동구1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/차준석1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/채정우1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/김현철1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/이경륜1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/서지영1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/장민정1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/곽호영1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/이소진1.jpg)
-![](/assets/posts/2026-annual_meeting_photos/김동현1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/워크샵_단체사진.jpg)
+![](/assets/posts/2026-annual-meeting-photos/한종성1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/김재현1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/장하영1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpeg)
+![](/assets/posts/2026-annual-meeting-photos/김재경1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/김소영1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/이동구1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/차준석1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/채정우1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/김현철1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/이경륜1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/서지영1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/장민정1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/곽호영1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/이소진1.jpg)
+![](/assets/posts/2026-annual-meeting-photos/김동현1.jpg)
 
 
 
