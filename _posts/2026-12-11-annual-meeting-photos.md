@@ -5,7 +5,7 @@ categories : ['photos']
 tags :  ["Annual Meeting", "Workshop"]
 header:
   teaser: /assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpg
-  image:/assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpg
+  image: /assets/posts/2026-annual-meeting-photos/본행사_단체사진.jpg
 ---
 
 
